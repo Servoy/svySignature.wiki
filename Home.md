@@ -57,3 +57,8 @@ Get signature image as base64 string.
 
 ### setDataUrl
 Draw signature image with a base 64 string.
+
+## Handlers
+There two handlers which can detect when a user starts writing and when they are finished.
+### onBegin
+### onEnd
