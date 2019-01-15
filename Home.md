@@ -14,7 +14,8 @@ First add the component to a form by dragging it into the form using the Palette
 //Start by initializing the signature object. 
 //The onShow event will be used here to initialize when the form is displayed.
 function onShow(firstShow, event) {
-	elements.pad.init({ })
+//initialize the component with a black pen color.
+	elements.pad.init({ penColor:'black' })
 }
 
 //when you want to save the signature, create a simple handler:
