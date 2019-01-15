@@ -11,7 +11,8 @@ If you would like to see the component in an example install the included soluti
 First add the component to a form by dragging it into the form using the Palette Wizard.  It should be under svySignature (pad).
 
 ```javascript
-//Start by initializing the signature object. The onShow event will be used here to initialize when the form is displayed.
+//Start by initializing the signature object. 
+//The onShow event will be used here to initialize when the form is displayed.
 function onShow(firstShow, event) {
 	elements.pad.init({ })
 }
